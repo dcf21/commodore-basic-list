@@ -6,7 +6,7 @@
 # produced by the Commodore 64, Commodore 16, etc. It supports all the BASIC
 # extensions added in the Commodore 128.
 #
-# Copyright (C) 2022-2025 Dominic Ford <https://dcford.org.uk/>
+# Copyright (C) 2022-2026 Dominic Ford <https://dcford.org.uk/>
 #
 # This code is free software; you can redistribute it and/or modify it under
 # the terms of the GNU General Public License as published by the Free Software
@@ -154,8 +154,7 @@ if __name__ == "__main__":
                         stream=sys.stdout,
                         format='[%(asctime)s] %(levelname)s:%(filename)s:%(message)s',
                         datefmt='%d/%m/%Y %H:%M:%S')
-    logger = logging.getLogger(__name__)
-    logger.debug(__doc__.strip())
+    logging.debug(__doc__.strip())
 
     # Read input parameters
     parser = argparse.ArgumentParser(description=__doc__)
