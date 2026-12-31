@@ -22,7 +22,7 @@ This script was used by the author to recover all the 8-bit Commodore tapes arch
 
 ## License
 
-This code is distributed under the Gnu General Public License V3. It is (C) Dominic Ford 2022.
+This code is distributed under the Gnu General Public License V3. It is (C) Dominic Ford 2022-2027.
 
 ## Author
 

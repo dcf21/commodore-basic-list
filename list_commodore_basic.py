@@ -6,7 +6,7 @@
 # produced by the Commodore 64, Commodore 16, etc. It supports all the BASIC
 # extensions added in the Commodore 128.
 #
-# Copyright (C) 2022-2026 Dominic Ford <https://dcford.org.uk/>
+# Copyright (C) 2022-2027 Dominic Ford <https://dcford.org.uk/>
 #
 # This code is free software; you can redistribute it and/or modify it under
 # the terms of the GNU General Public License as published by the Free Software
@@ -36,6 +36,8 @@ import sys
 from typing import Tuple, Union
 
 from constants import petscii_upper, petscii_ctrl, commodore_basic_tokens
+
+from archive_helpers.logging_config import configure_logging
 
 
 def create_listing_from_file(filename: str, prg: bool) -> Tuple[str, int, bool]:
@@ -150,10 +152,7 @@ def create_listing_from_bytes(byte_list: Union[bytes, bytearray]) -> Tuple[str, 
 # Do it right away if we're run as a script
 if __name__ == "__main__":
     # Set up a logging object
-    logging.basicConfig(level=logging.INFO,
-                        stream=sys.stdout,
-                        format='[%(asctime)s] %(levelname)s:%(filename)s:%(message)s',
-                        datefmt='%d/%m/%Y %H:%M:%S')
+    configure_logging()
     logging.debug(__doc__.strip())
 
     # Read input parameters
